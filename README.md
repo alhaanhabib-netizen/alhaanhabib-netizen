@@ -9,7 +9,7 @@
 ## 🚀 About Me
 
 - 🎓 **1st Year EE** at **Indian Institute of Technology Roorkee**
-- 🐍 Learning **Python** via PY4E & Bro Code's tutorial — progressing alongside college
+- 🐍 Learning **Python** and **C++**
 - 🎯 Working toward **AI/ML Engineering** — DSA & Math foundations next
 - 🌱 Documenting my journey here, however slow or fast it goes
 
@@ -28,14 +28,6 @@
 
 ---
 
-## 🔥 Currently Doing
-
-- PY4E Lessons 12-13 (Network, Web Services)
-- Fetching & parsing JSON from public APIs
-- Pushing all exercises to GitHub
-- Setting up VS Code debugger (F5/F10/F11)
-
----
 
 ## 💻 Projects
 
@@ -48,7 +40,6 @@
 
 ## 🎯 Next Up
 
-- Finish PY4E completely
 - Start OOP deep-dive (classes, inheritance, dunder methods)
 - Solve first LeetCode problems in Python
 - Build something with NumPy & Matplotlib
